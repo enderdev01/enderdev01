@@ -17,7 +17,7 @@ Fullstack developer desde Perú 🇵🇪. Construyo productos web completos — 
 | | Proyecto | Descripción |
 |---|---|---|
 | 🗳️ | [versus-electoral-pe](https://github.com/enderdev01/versus-electoral-pe) | Compara candidaturas municipales de Lima, sus propuestas y noticias de fuentes periodísticas. → [versuselectoral.com](https://www.versuselectoral.com/) |
-| 💧 | [mis-servicios-donde](https://github.com/enderdev01/mis-servicios-donde) | Piloto comunitario de cortes de agua, luz e internet: agrupa reportes anónimos por celda H3 para mostrar patrones locales sin publicar ubicaciones exactas. Alertas opcionales por Telegram. → [demo](https://mis-servicios-donde.vercel.app) |
+| 💧 | [mis-servicios-donde](https://github.com/enderdev01/mis-servicios-donde) | Piloto comunitario de cortes de agua, luz e internet: agrupa reportes anónimos por celda H3 para mostrar patrones locales sin publicar ubicaciones exactas. Alertas opcionales por Telegram. → [reportatuservicio.lat](https://www.reportatuservicio.lat/) |
 | 🔐 | [selnote-web](https://github.com/enderdev01/selnote-web) | Notas cifradas localmente y sincronizadas entre dispositivos. Sin cuentas, sin backend central. → [demo](https://enderdev01.github.io/selnote-web/) |
 | 📚 | [yomiru-manga-web](https://github.com/enderdev01/yomiru-manga-web) | Ecosistema para leer manga y libros: app móvil en Expo, API en Fastify, web en Astro e ingestor, en un monorepo. → [web](https://yomiru-manga-web.vercel.app) |
 | 🎬 | [butacas-libres](https://github.com/enderdev01/butacas-libres) | Cuántas butacas quedan en cada función de cine, por sede y por película. Lee en vivo Cineplanet, Cinemark y Cinépolis. Sin dependencias, sin base de datos. |
